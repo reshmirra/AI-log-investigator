@@ -1,10 +1,12 @@
 # Safe AI Log Investigator
 
-A practical DevOps + AI project showing how to analyze production-style logs with AI **without sending raw logs to the AI model**.
+Privacy-first AI log analysis for incident response: sanitize, aggregate, then analyze with a **local** LLM so no sensitive data leaves the machine.
 
 ## Why this project exists
 
-Many engineers paste raw production logs into AI tools during incidents.
+During on-call troubleshooting, the quickest move is to paste
+logs into an AI chat, but logs contain emails, IPs and tokens. I wanted a workflow that gets
+AI help without leaking data.
 
 That can be risky because logs may contain:
 
@@ -64,12 +66,5 @@ This is a teaching demo with fake logs.
 
 Do not upload real production logs to external AI tools unless your company has approved it.
 
-## Connect With Me
-- ** Watch the video** : https://youtu.be/_PbtLSTiPZ4
-- **YouTube**: [Subscribe to @learnwithdevopsengineer](https://www.youtube.com/@learnwithdevopsengineer)
-- **Project Video**: [Safe AI Log Investigator Demo](https://youtu.be/_PbtLSTiPZ4)
-- **Newsletter**: [Subscribe to LearnWithDevOpsEngineer](https://learnwithdevopsengineer.beehiiv.com/)
-- **Topmate Sessions**:
-  - [Kubernetes Incident Handling](https://topmate.io/learnwithdevopsengineer/2039398)
-  - [1:1 Session](https://topmate.io/learnwithdevopsengineer/2039323)
-  - [CI/CD Pipeline Simulation Pack](https://topmate.io/learnwithdevopsengineer/2054727)
+## link
+https://youtu.be/uCfRCH0kdoY
